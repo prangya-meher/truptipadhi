@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truptimayee Padhi - Data Scientist</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+              <div class="black_box">
+                <div class="black-img"><img src="assets/images/anime-removebg-preview.png" style="height: 300px; width: 300px; object-fit: cover;" alt=""></div>
+                <div class="black-text">
+                      <h1>welcome</h1>
+        <h1>to</h1>
+        <h1>my</h1>
+        <h1>website..</h1>
+                </div>
+      
+      </div>
+        <div class="container nav-container">
+            <a href="#home" class="logo">Truptimayee.</a>
+            <nav class="nav-links">
+                <ul id="nav-list" class="nav-list">
+                    <li><a href="#home" class="nav-item">Home</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                    <li><a href="#services" class="nav-item">Services</a></li>
+                    <li><a href="#projects" class="nav-item">Projects</a></li>
+                    <li><a href="#contact" class="nav-item">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+            <div class="container home-container">
+                <div class="home-content">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-title">
+                        TRUPTI<span class="highlight" id="mayee-text">MAYEE</span> PADHI
+                    </h1>
+                    <h2 class="hero-subtitle">Professional market research analyst</h2>
+                    <p class="hero-desc">
+                       I transform complex market data into actionable insights to drive strategic business decisions.
+Specializing in consumer research, competitive analysis, and data-driven strategy.
+                    </p>
+                    <div class="home-buttons">
+                        <button class="btn btn-primary"
+                            onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact
+                            Me</button>
+                        <button class="btn btn-outline" onclick="window.open('assets/trupti-resume.pdf', '_blank')">
+  Download CV
+</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/trupti-padhi" target="_blank" class="social-icon" aria-label="GitHub"><i
+                                class="fab fa-github" ></i></a>
+                        <a href="https://www.linkedin.com/in/truptimayee-padhi-233504279" target="_blank" class="social-icon" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="home-image">
+                    <!-- Placeholder image, later replaced by actual client image -->
+                    <div class="image-wrapper">
+                        <img src="assets/images/hero.jpg"
+                            class="profile-img">
+                        <div class="image-backdrop"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="about-container">
+                    <div class="about-image">
+                        <img src="assets/images/about.jpg"
+                            alt="About Truptimayee" class="about-img">
+                    </div>
+                    <div class="about-text">
+                        <h3>Passionate about Market Research & Data Analysis</h3>
+                        <p>
+                         As a Market Research Analyst, I transform raw data into meaningful insights that help businesses better understand their customers, competitors, and evolving market trends. I focus on analyzing consumer behavior, identifying new opportunities, and providing clarity that supports informed decision-making.
+                        </p>
+                        <p>
+                         By combining research methodologies, data analysis, and visualization techniques, I help organizations make strategic decisions with confidence. My goal is to turn complex information into actionable insights that drive growth, strengthen marketing strategies, and improve overall business performance.
+                        </p>
+                        <div class="skills-wrapper">
+                            <h4>Core Skills</h4>
+                            <div class="skills-grid">
+                                <div class="skill-tag">Python & R</div>
+                                <div class="skill-tag">Machine Learning</div>
+                                <div class="skill-tag">SQL & Databases</div>
+                                <div class="skill-tag">Data Visualization</div>
+                                <div class="skill-tag">Deep Learning</div>
+                                <div class="skill-tag">Statistical Analysis</div>
+                                <div class="skill-tag">Big Data Tools</div>
+                                <div class="skill-tag">Predictive Modeling</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>My Services</h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="services-container">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Market Research</h3>
+                        <p>Conducting research to understand industry trends, customer needs, and market opportunities to support strategic business decisions.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+                        <h3>Consumer Insights Analysis</h3>
+                        <p>Analyzing customer behavior and feedback to improve marketing strategies, product development, and customer experience.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-database"></i></div>
+                        <h3>Data Analysis</h3>
+                        <p>Interpreting data to uncover key insights, identify trends, and enable informed decision-making.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                        <h3>Competitive & Trend Analysis</h3>
+                        <p>Evaluating competitors and market trends to identify opportunities, assess risks, and maintain a competitive advantage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <div class="separator"></div>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/anime.jpg"
+                                alt="Project 1">
+                        </div>
+                        <div class="project-info">
+                            <h3>Sales Forecasting Model</h3>
+                            <p>An end-to-end time series forecasting system leveraging XGBoost to predict quarterly
+                                retail sales efficiently.</p>
+                            <div class="project-tags">
+                                <span>Python</span><span>XGBoost</span><span>Pandas</span>
+                            </div>
+                            <div class="git">Git</div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="https://via.placeholder.com/400x250/1e3a8a/ffffff?text=NLP+Analysis"
+                                alt="Project 2">
+                        </div>
+                        <div class="project-info">
+                            <h3>Customer Sentiment Analysis</h3>
+                            <p>A natural language processing pipeline to analyze customer reviews and gauge brand
+                                perception in real-time.</p>
+                            <div class="project-tags">
+                                <span>NLP</span><span>Transformers</span><span>Flask</span>
+                            </div>
+                             <div class="git">Git</div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="https://via.placeholder.com/400x250/1e3a8a/ffffff?text=Recommendation+Engine"
+                                alt="Project 3">
+                        </div>
+                        <div class="project-info">
+                            <h3>Recommendation Engine</h3>
+                            <p>A collaborative filtering recommendation system built for an e-commerce platform to
+                                increase user engagement.</p>
+                            <div class="project-tags">
+                                <span>PyTorch</span><span>SQL</span><span>AWS</span>
+                            </div>
+                             <div class="git">Git</div>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="https://via.placeholder.com/400x250/1e3a8a/ffffff?text=Anomaly+Detection"
+                                alt="Project 4">
+                        </div>
+                        <div class="project-info">
+                            <h3>Fraud Detection System</h3>
+                            <p>Deployed an anomaly detection algorithm on financial transaction data to identify and
+                                block fraudulent activities.</p>
+                            <div class="project-tags">
+                                <span>Scikit-Learn</span><span>Spark</span><span>Tableau</span>
+                            </div>
+                             <div class="git">Git</div>
+                        </div>
+                    </div>
+
+                    <!-- Hidden Projects (Revealed on click) -->
+                    <div class="project-card hidden-project">
+                        <div class="project-img-wrapper">
+                            <img src="https://via.placeholder.com/400x250/1e3a8a/ffffff?text=Computer+Vision"
+                                alt="Project 5">
+                        </div>
+                        <div class="project-info">
+                            <h3>Medical Image Classifier</h3>
+                            <p>A deep learning CNN model to classify x-ray images and assist radiologists in initial
+                                diagnosis.</p>
+                            <div class="project-tags">
+                                <span>TensorFlow</span><span>OpenCV</span>
+                            </div>
+                             <div class="git">Git</div>
+                        </div>
+                    </div>
+                    <div class="project-card hidden-project">
+                        <div class="project-img-wrapper">
+                            <img src="https://via.placeholder.com/400x250/1e3a8a/ffffff?text=Dashboard" alt="Project 6">
+                        </div>
+                        <div class="project-info">
+                            <h3>Executive Analytics Dashboard</h3>
+                            <p>An interactive Power BI dashboard aggregating data from multiple APIs to track key
+                                performance indicators.</p>
+                            <div class="project-tags">
+                                <span>Power BI</span><span>DAX</span><span>APIs</span>
+                            </div>
+                             <div class="git">Git</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects-action">
+                    <button class="btn btn-outline" id="show-more-btn">Show More Projects</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Let's Discuss Your Data Needs</h3>
+                        <p>Whether you need predictive analytics, interactive dashboards, or a robust data pipeline, I'm
+                            here to help turn your data into your most valuable asset.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>truptymaipadhy@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Available for Remote Worldwide</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 8249272775</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <!-- <form action="https://formsubmit.co/meherprangya@gmail.com" method="post" class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                        </form> -->
+                    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contact-form">
+    <!-- Web3Forms API Key -->
+    <input type="hidden" name="access_key" value="7b24a781-6f27-4c05-9b8f-89525e00a4c9">
+    <div class="form-group">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+    </div>
+    <div class="form-group">
+        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+    </div>
+    <div class="form-group">
+        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary submit-btn">
+        Send Message <i class="fas fa-paper-plane"></i>
+    </button>
+</form>
+           </div>
+                
+                
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">Truptimayee.</div>
+            <div class="footer-socials">
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Truptimayee Padhi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <div id="popup" class="popup">
+  <div class="popup-content">
+    <h3>Message Sent Successfully!</h3>
+    <p>Thank you for reaching out. I will get back to you soon.</p>
+    <button id="closePopup">OK</button>
+  </div>
+</div>
+
+    <!-- GSAP via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
